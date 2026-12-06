@@ -12,7 +12,7 @@ Abre `index.html` en un navegador moderno o activa GitHub Pages en Settings → 
 - Progresión por niveles, metas de largo plazo y eventos aleatorios diarios.
 - Trabajos, salarios, energía y horas diarias.
 - Ciudad explorable con lugares y recompensas.
-- Cinco personajes originales, afinidad, regalos y citas desbloqueables.
+- Cinco personajes originales con retratos ilustrados, pantallas de conversación, respuestas interactivas, afinidad, regalos, escenas personales y citas desbloqueables.
 - Eventos aleatorios al comenzar cada nuevo día.
 - Rutinas y recompensas diarias, teléfono personal y ocho encuentros con decisiones.
 - Escenas personales para los cinco personajes, con cuatro capítulos de vínculo por personaje.
@@ -33,4 +33,4 @@ El progreso se guarda en el almacenamiento local del navegador. Para conservarlo
 
 ## Estado de desarrollo
 
-El archivo principal se ha revisado y el JavaScript pasa una comprobación de sintaxis. Aun así, conviene probar la partida en el navegador y revisar el equilibrio de progresión en una sesión real. La duración depende del ritmo de cada jugador.
+El archivo principal se ha revisado y el JavaScript pasa una comprobación de sintaxis. Las conversaciones incluyen retratos gráficos creados con CSS y escenas interactivas con elecciones que modifican la afinidad. Aun así, conviene probar la partida en el navegador y revisar el equilibrio de progresión en una sesión real. La duración depende del ritmo de cada jugador.

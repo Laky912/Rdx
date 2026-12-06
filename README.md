@@ -15,7 +15,9 @@ Abre `index.html` en un navegador moderno o activa GitHub Pages en Settings → 
 - Cinco personajes originales, afinidad, regalos y citas desbloqueables.
 - Eventos aleatorios al comenzar cada nuevo día.
 - Rutinas y recompensas diarias, teléfono personal y ocho encuentros con decisiones.
-- Escenas personales para los cinco personajes, desbloqueables mediante afinidad.
+- Escenas personales para los cinco personajes, con cuatro capítulos de vínculo por personaje.
+- Diez historias secundarias con requisitos, recompensas y seguimiento.
+- Tres epílogos alternativos: empresarial, comunitario y romántico.
 - Misiones, objetivos ampliados y logros de colección, relaciones, exploración, reputación y economía.
 - Viviendas, negocios e ingresos pasivos.
 - Habilidades, actividades, misiones y logros.
@@ -27,3 +29,8 @@ Abre `index.html` en un navegador moderno o activa GitHub Pages en Settings → 
 `RDXSTART`, `NUEVAVIDA`, `PRIMERNEGOCIO`, `AMIGOS`, `RDX1000`.
 
 El progreso se guarda en el almacenamiento local del navegador. Para conservarlo al cambiar de dispositivo, exporta tu partida desde el apartado Guardar.
+
+
+## Estado de desarrollo
+
+El archivo principal se ha revisado y el JavaScript pasa una comprobación de sintaxis. Aun así, conviene probar la partida en el navegador y revisar el equilibrio de progresión en una sesión real. La duración depende del ritmo de cada jugador.

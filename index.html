@@ -68,15 +68,16 @@ function giveGift(i){
 }
 function dateWith(i){
  if(S.girls[i]<30)return alert('Necesitas al menos 30 de afinidad.');
- if(!canAct(2,10))return;const cost=45;if(S.money<cost){S.hours+=2;S.energy+=10;return alert('Necesitas $45 para organizar la cita.');}
- S.money-=cost;S.dates++;S.girls[i]=Math.min(100,S.girls[i]+18);S.mood=Math.min(100,S.mood+18);xp(35);
+ const cost=45;if(S.money<cost)return alert('Necesitas $45 para organizar la cita.');
+ if(!canAct(2,10))return;
+ S.money-=cost;S.stats.spent+=cost;S.dates++;S.girls[i]=Math.min(100,S.girls[i]+18);S.mood=Math.min(100,S.mood+18);xp(35);
  log('Tuviste una cita con '+names[i]+'. La relación se hizo más cercana.');save();render();
 }
-function buyBiz(i){let b=businesses[i];if(S.money<b[1])return;S.money-=b[1];S.biz.push(i);log('Compraste: '+b[0]+'.');xp(40);save();render()}
-function buyHome(i){if(i<=S.house||S.money<homes[i][1])return;S.money-=homes[i][1];S.house=i;log('Te mudaste a: '+homes[i][0]+'.');xp(60);save();render()}
+function buyBiz(i){let b=businesses[i];if(S.money<b[1])return;S.money-=b[1];S.stats.spent+=b[1];S.biz.push(i);log('Compraste: '+b[0]+'.');xp(40);save();render()}
+function buyHome(i){if(i<=S.house||S.money<homes[i][1])return;S.money-=homes[i][1];S.stats.spent+=homes[i][1];S.house=i;log('Te mudaste a: '+homes[i][0]+'.');xp(60);save();render()}
 function studySkill(k){if(!canAct(2,10))return;S.skills[k]++;xp(25);log('Mejoraste '+k+'. Ahora nivel '+S.skills[k]+'.');save();render()}
 function activity(k){if(!canAct(1,5))return;if(k==='cook'){S.hunger=Math.min(100,S.hunger+25);S.skills.cooking++}if(k==='gym'){S.hp=Math.min(100,S.hp+8);S.skills.fitness++}if(k==='game')S.mood=Math.min(100,S.mood+18);if(k==='walk'){S.mood=Math.min(100,S.mood+12);S.hp=Math.min(100,S.hp+3)}if(k==='clean')S.mood=Math.min(100,S.mood+5);S.stats.activities++;S.daily.activity++;xp(8);log('Actividad realizada: '+k+'.');save();render()}
-function buyItem(i){let g=[35,50,90,160,220,650,900,6500][i];if(S.money<g)return;S.money-=g;S.items.push(i);if(i===0)S.hunger=Math.min(100,S.hunger+25);if(i===1)S.energy=Math.min(100,S.energy+10);if(i===3)S.skills.study++;if(i===4)S.mood=Math.min(100,S.mood+15);if(i===5)S.pet=true;if(i===7)S.car=true;log('Compraste un objeto en la tienda.');save();render()}
+function buyItem(i){let g=[35,50,90,160,220,650,900,6500][i];if(S.money<g)return;S.money-=g;S.stats.spent+=g;S.items.push(i);if(i===0)S.hunger=Math.min(100,S.hunger+25);if(i===1)S.energy=Math.min(100,S.energy+10);if(i===3)S.skills.study++;if(i===4)S.mood=Math.min(100,S.mood+15);if(i===5)S.pet=true;if(i===7)S.car=true;log('Compraste un objeto en la tienda.');save();render()}
 function redeem(){let el=$('codeInput'),c=el.value.trim().toUpperCase();let rewards={'RDXSTART':{money:500,xp:50,msg:'Paquete de bienvenida'},'NUEVAVIDA':{money:850,xp:75,msg:'Un nuevo comienzo'},'PRIMERNEGOCIO':{money:1200,xp:100,msg:'Capital emprendedor'},'AMIGOS':{money:350,mood:20,msg:'Regalo para socializar'},'RDX1000':{money:1000,xp:150,msg:'Bono RDX'}};if(!c)return alert('Escribe un código.');if(S.codes.includes(c))return alert('Ese código ya fue utilizado.');if(!rewards[c])return alert('Código no válido. Revisa que esté bien escrito.');let r=rewards[c];S.codes.push(c);S.money+=r.money||0;S.mood=Math.min(100,S.mood+(r.mood||0));xp(r.xp||0);log('Canjeaste '+c+': '+r.msg+'.');save();alert('¡Código canjeado! Recibiste '+fmt(r.money||0)+'.');render()}
 function bankMove(dir){let n=Math.floor(Number($('bankAmount').value));if(!n||n<1)return alert('Escribe una cantidad válida.');if(dir===1){if(S.money<n)return alert('No tienes tanto dinero.');S.money-=n;S.bank+=n}else{if(S.bank<n)return alert('No tienes tanto saldo.');S.bank-=n;S.money+=n}save();render()}
 function claimDaily(id,money,points){if(!S.daily[id]||S.daily.claimed.includes(id))return;S.daily.claimed.push(id);S.money+=money;S.reputation+=1;xp(points);log('Cobraste una recompensa diaria: '+fmt(money)+'.');save();render()}\nfunction resolveEvent(i,choice){

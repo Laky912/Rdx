@@ -73,6 +73,12 @@ function dialogueChoice(i,k){
  save();
  const box=$('dialogueModal');if(box){box.querySelector('.small').textContent='Afinidad actual: '+S.girls[i]+'/100';box.querySelectorAll('.choice').forEach(b=>b.disabled=true);let done=document.createElement('button');done.className='primary';done.textContent='Terminar conversación';done.onclick=closeDialogue;box.querySelector('.dialogue-grid>div:last-child').appendChild(done)}
 }
+function showCharacterScene(i,title,story){
+ const icons=['👩🏻‍🎨','👩🏻‍⚕️','👩🏻‍🍳','👩🏻‍🎤','👩🏻‍🌾'];
+ const backdrop=document.createElement('div');backdrop.className='dialogue-backdrop';backdrop.id='dialogueModal';
+ backdrop.innerHTML='<section class="dialogue"><div class="dialogue-head"><div><span class="pill">ESCENA PERSONAL</span><h2>'+names[i]+' · '+title+'</h2></div><button onclick="closeDialogue()">✕</button></div><div class="dialogue-grid"><div class="portrait big v'+i+'"><span class="figure">'+icons[i]+'</span><span class="tag">'+names[i]+' · Puerto Aurora</span></div><div><div class="speech">'+story+'</div><p class="muted">La confianza entre ustedes sigue creciendo.</p><button class="primary" onclick="closeDialogue()">Continuar</button></div></div></section>';
+ document.body.appendChild(backdrop);
+}
 function bondScene(i){
  let level=S.girls[i]>=100?100:S.girls[i]>=75?75:S.girls[i]>=50?50:S.girls[i]>=25?25:0;
  if(!level)return alert('Necesitas 25 de afinidad.');
@@ -112,7 +118,7 @@ function bondScene(i){
  ];
  let tier=level===25?0:level===50?1:level===75?2:3;
  S.bondStories.push(key);S.reputation+=3;S.mood=Math.min(100,S.mood+15);xp(35+level);
- log('Recuerdo especial con '+names[i]+': '+scenes[i][tier]);save();alert(scenes[i][tier]);render();
+ log('Recuerdo especial con '+names[i]+': '+scenes[i][tier]);save();showCharacterScene(i,'Un recuerdo especial',scenes[i][tier]);
 }
 function giveGift(i){
  const at=S.items.indexOf(2);if(at<0)return alert('Compra primero un regalo en la tienda.');

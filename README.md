@@ -12,7 +12,7 @@ Abre `index.html` en un navegador moderno o activa GitHub Pages en Settings → 
 - Progresión por niveles, metas de largo plazo y eventos aleatorios diarios.
 - Trabajos, salarios, energía y horas diarias.
 - Ciudad explorable con lugares y recompensas.
-- Cinco personajes originales con retratos ilustrados, pantallas de conversación, respuestas interactivas, afinidad, regalos, escenas personales y citas desbloqueables.
+- Cinco personajes originales con retratos ilustrados hechos en CSS, una escena panorámica de Puerto Aurora, pantallas de conversación, respuestas interactivas, afinidad, regalos, escenas personales y citas desbloqueables.
 - Eventos aleatorios al comenzar cada nuevo día.
 - Rutinas y recompensas diarias, teléfono personal y ocho encuentros con decisiones.
 - Escenas personales para los cinco personajes, con cuatro capítulos de vínculo por personaje.

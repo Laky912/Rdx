@@ -14,7 +14,9 @@ Abre `index.html` en un navegador moderno o activa GitHub Pages en Settings → 
 - Ciudad explorable con lugares y recompensas.
 - Cinco personajes originales, afinidad, regalos y citas desbloqueables.
 - Eventos aleatorios al comenzar cada nuevo día.
-- Misiones, objetivos ampliados y logros de colección, relaciones, exploración y economía.
+- Rutinas y recompensas diarias, teléfono personal y ocho encuentros con decisiones.
+- Escenas personales para los cinco personajes, desbloqueables mediante afinidad.
+- Misiones, objetivos ampliados y logros de colección, relaciones, exploración, reputación y economía.
 - Viviendas, negocios e ingresos pasivos.
 - Habilidades, actividades, misiones y logros.
 - Tienda, inventario, banco y códigos canjeables.

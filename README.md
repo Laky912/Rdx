@@ -11,7 +11,9 @@ Abre `index.html` en un navegador moderno o activa GitHub Pages en Settings → 
 - Historia por capítulos y progresión por niveles.
 - Trabajos, salarios, energía y horas diarias.
 - Ciudad explorable con lugares y recompensas.
-- Cinco personajes originales y sistema de afinidad.
+- Cinco personajes originales, afinidad, regalos y citas desbloqueables.
+- Eventos aleatorios al comenzar cada nuevo día.
+- Objetivos ampliados de progreso y logros.
 - Viviendas, negocios e ingresos pasivos.
 - Habilidades, actividades, misiones y logros.
 - Tienda, inventario, banco y códigos canjeables.

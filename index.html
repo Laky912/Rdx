@@ -29,6 +29,7 @@ button,input,select{font:inherit}button{background:#30283a;border:1px solid #625
 <div class="class" data-class="Pícaro"><b>Pícaro</b><small>Ágil. Ataques rápidos y críticos.</small></div>
 <div class="class" data-class="Arcanista"><b>Arcanista</b><small>Magia sombría. Poder y concentración.</small></div></div></div>
 <button id="startBtn" style="width:100%;margin-top:12px">Comenzar la aventura</button></div></div>
+<div id="menuLayer" class="menu-layer hidden"><div class="menu-card" id="menuCard"></div></div><div id="toast" class="toast"></div>
 <script>
 (()=>{'use strict';
 const canvas=document.getElementById('world'),ctx=canvas.getContext('2d'),$=id=>document.getElementById(id);
